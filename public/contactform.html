@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"> <!-- Especifica a codificação de caracteres para o document
+o HTML -->
+<link rel="stylesheet" href="/style.css"> <!-- Link para o arquivo CSS externo par
+a estilização -->
+<link rel="preconnect" href="<https://fonts.gstatic.com>"> <!-- Preconexão para ca
+rregar fontes mais rapidamente -->
+<link href="<https://fonts.googleapis.com/css2?family=Poppins&display=swap>" rel
+="stylesheet"> <!-- Link para fontes Google para a fonte 'Poppins' -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Meta t
+ag de design responsivo -->
+<title>Formulário de Contato</title> <!-- Título do documento mostrado na aba do n
+avegador -->
+
+<script src="<https://www.google.com/recaptcha/api.js>" async defer></script> <!-- Car
+rega a API do Google reCAPTCHA -->
+</head>
+<body>
+<div class="form-container"> <!-- Container para o formulário para estilização esp
+ecífica -->
+<form class="contact-form"> <!-- Elemento de formulário onde as entradas do us
+uário serão enviadas -->
+<h2>CONTATO</h2> <!-- Cabeçalho do formulário -->
+<input type="text" id="name" placeholder="Full name"><br> <!-- Campo para 
+o nome -->
+<input type="email" id="email" placeholder="Email"><br> <!-- Campo para o 
+email, valida formato de email -->
+<input type="text" id="subject" placeholder="Subject"><br> <!-- Campo para 
+o assunto -->
+<textarea id="message" placeholder="Message" cols="30" rows="10"></textare
+a><br> <!-- Textarea para o input de mensagem mais longa -->
+
+<div class="g-recaptcha" data-sitekey="SUA_SITE_KEY"></div><br> <!-- Elemento do Googl
+e reCAPTCHA -->s
+<input type="submit" class="submit" value="Send Message"> <!-- Botão de en
+vio para enviar os dados do formulário -->
+</form>
+</div>
+<script src="/app.js"></script> <!-- Link para o arquivo JavaScript externo para s
+cripts -->
+</body>
+</html>
